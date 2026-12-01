@@ -30,41 +30,11 @@ We aim to acknowledge a report within five business days. We will tell you wheth
 issue is in scope, and we will credit you in the advisory when it is resolved, unless
 you ask us not to.
 
-## Current status, stated plainly
+## Supported scope
 
-Read this before you spend time on a report.
-
-- **Entros runs on Solana devnet. There is no mainnet deployment yet.** No user funds
-  are at risk from any finding today.
-- **No external security audit has been completed.** One is planned before mainnet.
-
-We would still like to hear about anything you find.
-
-## Scope
-
-**In scope**
-
-- The on-chain Anchor programs in `protocol-core`
-- The zero-knowledge circuits in `circuits`
-- The mobile proving library in `entros-mopro`
-- The client SDK in `pulse-sdk`
-- The off-chain relay in `executor-node`
-- The verification web application in `entros.io`
-- The mobile application in `entros-mobile`
-- The integration surface in `entros-verify`
-- The Realms voter-weight program in `entros-governance-plugin`
-
-**Out of scope**
-
-- Server-side validation logic, which is not published and cannot be reviewed from
-  source
-- Findings that require a leaked private key or a compromised device
-- Findings that require privileged protocol authority
-- Denial of service through ordinary network volume
-- Reports produced only by an automated scanner, with no analysis
-- Best-practice observations with no demonstrated impact
-- Third-party dependencies, which should be reported to their maintainers
-- `token-contracts`, which contains documentation only and ships no code
+Report issues in the published Pulse SDK and maintained paired browser verification interfaces on Solana devnet.
+Include the package version, browser, and affected interface. Use fixtures for capture and verification reports.
+Report upstream dependency issues to the affected dependency maintainer.
 
 ## Disclosure
 
